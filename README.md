@@ -1,2 +1,2 @@
 # MAN-VS-MACHINE---Rock-Paper-Scissors
-Bash Battle: Rock, Paper, Scissors Assignment for linux
+Welcome to the battle of the ages, MAN VS MACHINE in the game of ROCK PAPER SCISSORS. This is part of my Project 2 Battle Bash- rock, paper, scissors assignment for my Linux college class.. I'll be leaving notes in the code showcasing my understanding of how it works. Once ready to play, go into the terminal and type chmod +x rps.sh to make it executable, then type ./rps.sh to start playing.
